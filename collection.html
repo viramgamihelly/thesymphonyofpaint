@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Collection | Symphony of Paint</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">Symphony<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html" class="active">Collection</a></li>
+            <li><a href="stories.html">Stories</a></li>
+            <li><a href="studio.html">Studio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE INTRO -->
+        <section class="page-banner">
+
+            <p class="section-label">A WORLD OF COLOURS</p>
+
+            <h1>The Collection</h1>
+
+            <p>
+                Every artwork holds a little story.
+                Here's a glimpse of mine.
+            </p>
+
+        </section>
+
+
+        <!-- GALLERY -->
+        <section class="section">
+
+            <div class="section-header">
+
+                <p class="section-label">MADE WITH LOVE AND PATIENCE</p>
+
+                <h2 class="section-heading">Explore my artworks</h2>
+
+                <p class="section-description">
+                    Paintings, sketches and creations inspired by imagination,
+                    devotion and the beauty of little details.
+                </p>
+
+            </div>
+
+
+            <!-- FILTER BUTTONS -->
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="all">All</button>
+
+                <button class="filter-btn" data-filter="acrylic">Acrylic Paintings</button>
+
+                <button class="filter-btn" data-filter="sketch">Sketches</button>
+
+                <button class="filter-btn" data-filter="traditional">Traditional Art</button>
+
+            </div>
+
+
+            <!-- ARTWORK GRID -->
+            <div class="artwork-grid" id="artworkGrid">
+
+
+                <article class="artwork-card" data-category="acrylic">
+
+                    <div class="artwork-image">
+                        <img src="assets/artworks/where-love-becomes-divine.jpg" alt="Where Love Becomes Divine">
+                    </div>
+
+                    <div class="artwork-info">
+                        <p class="artwork-category">Acrylic on Canvas · 22 × 37 inches</p>
+                        <h3>Where Love Becomes Divine</h3>
+                        <p>Radha and Krishna — a celebration of sacred love, devotion and togetherness.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="artwork-card" data-category="acrylic">
+
+                    <div class="artwork-image">
+                        <img src="assets/artworks/anantaya.jpg" alt="Anantaya The Infinite">
+                    </div>
+
+                    <div class="artwork-info">
+                        <p class="artwork-category">Acrylic on Canvas · 22 × 30 inches</p>
+                        <h3>Anantaya – The Infinite</h3>
+                        <p>A tribute to Mahadev, representing the eternal and infinite.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="artwork-card" data-category="traditional">
+
+                    <div class="artwork-image">
+                        <img src="assets/artworks/shreenathi-ji.jpg" alt="Shreenathi Ji">
+                    </div>
+
+                    <div class="artwork-info">
+                        <p class="artwork-category">Lippan Art · 24 × 30 inches</p>
+                        <h3>Shreenathi Ji</h3>
+                        <p>Handcrafted mirror work and textured patterns blending devotion and heritage.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="artwork-card" data-category="acrylic">
+
+                    <div class="artwork-image">
+                        <img src="assets/artworks/silent-dominion.jpg" alt="Silent Dominion">
+                    </div>
+
+                    <div class="artwork-info">
+                        <p class="artwork-category">Acrylic on Canvas · 24 × 28 inches</p>
+                        <h3>Silent Dominion</h3>
+                        <p>A black panther with a golden gaze against a crimson background, expressing quiet strength.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="artwork-card" data-category="sketch">
+
+                    <div class="artwork-image">
+                        <img src="assets/artworks/shree-krishna-sketch.jpg" alt="Shree Krishna pencil sketch">
+                    </div>
+
+                    <div class="artwork-info">
+                        <p class="artwork-category">Pencil Sketch · 21 × 30 cm</p>
+                        <h3>Shree Krishna</h3>
+                        <p>A pencil sketch featuring Krishna and Gau Mata.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="artwork-card" data-category="acrylic">
+
+                    <div class="artwork-image">
+                        <img src="assets/artworks/lakshmi-narayana.jpg" alt="Shri Lakshmi Narayana">
+                    </div>
+
+                    <div class="artwork-info">
+                        <p class="artwork-category">Acrylic on Canvas · 22 × 37 inches</p>
+                        <h3>Shri Lakshmi Narayana: Ananta Samanvaya</h3>
+                        <p>An exploration of divine harmony, prosperity and preservation. Work in progress.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="artwork-card" data-category="sketch">
+
+                    <div class="artwork-image">
+                        <img src="assets/artworks/lord-mahadev-sketch.jpg" alt="Lord Mahadev pencil sketch">
+                    </div>
+
+                    <div class="artwork-info">
+                        <p class="artwork-category">Pencil Sketch · 21 × 30 cm</p>
+                        <h3>Lord Mahadev</h3>
+                        <p>A pencil sketch inspired by the divine presence of Mahadev.</p>
+                    </div>
+
+                </article>
+
+
+                <article class="artwork-card" data-category="acrylic">
+
+                    <div class="artwork-image">
+                        <img src="assets/artworks/madhav.jpg" alt="Madhav The Eternal Charm of Shree Krishna">
+                    </div>
+
+                    <div class="artwork-info">
+                        <p class="artwork-category">Acrylic on Canvas · 21 × 21 inches</p>
+                        <h3>Madhav – The Eternal Charm of Shree Krishna</h3>
+                        <p>An acrylic creation celebrating the timeless charm of Shree Krishna.</p>
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <a href="index.html" class="logo">Symphony<span>.</span></a>
+                <p>Where colours become stories.</p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="stories.html">Stories</a>
+                    <a href="about.html">About</a>
+                    <a href="shop.html">Shop</a>
+                </div>
+            </div>
+
+            <div>
+                <h3>Connect</h3>
+                <div class="footer-links">
+                    <a href="mailto:viramgamihelly0059@gmail.com">Email</a>
+                    <a href="https://instagram.com/thesymphonyofpaint._" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Symphony of Paint. Created with love.
+        </div>
+
+    </footer>
+
+
+    <!-- SCRIPTS -->
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", () => {
+            navLinks.classList.toggle("show");
+        });
+
+        navLinks.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => {
+                navLinks.classList.remove("show");
+            });
+        });
+
+
+        // ARTWORK FILTER
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const artworkCards = document.querySelectorAll(".artwork-card");
+
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                const selectedFilter = button.dataset.filter;
+
+                filterButtons.forEach(btn => btn.classList.remove("active"));
+                button.classList.add("active");
+
+                artworkCards.forEach(card => {
+
+                    const category = card.dataset.category;
+
+                    if (selectedFilter === "all" || category === selectedFilter) {
+                        card.style.display = "";
+                    } else {
+                        card.style.display = "none";
+                    }
+
+                });
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

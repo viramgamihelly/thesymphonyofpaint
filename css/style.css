@@ -1,0 +1,805 @@
+
+/* ========================================
+   SYMPHONY OF PAINT
+   Main Website Stylesheet
+======================================== */
+
+/* ---------- 1. ROOT VARIABLES ---------- */
+
+:root {
+    --ivory: #F7F3EB;
+    --sand: #E7DCCB;
+    --taupe: #9A8065;
+    --espresso: #49372D;
+    --gold: #B69A69;
+    --white: #FFFFFF;
+    --muted: #80766C;
+
+    --heading-font: 'Cormorant Garamond', serif;
+    --body-font: 'Lato', sans-serif;
+
+    --section-padding: 100px 8%;
+    --transition: all 0.35s ease;
+}
+
+/* ---------- 2. RESET ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--ivory);
+    color: var(--espresso);
+    font-family: var(--body-font);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* ---------- 3. TYPOGRAPHY ---------- */
+
+h1, h2, h3, h4 {
+    font-family: var(--heading-font);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: clamp(3rem, 7vw, 6.5rem);
+}
+
+h2 {
+    font-size: clamp(2.3rem, 4vw, 4rem);
+}
+
+h3 {
+    font-size: 1.8rem;
+}
+
+p {
+    color: var(--muted);
+}
+
+.section-label {
+    color: var(--taupe);
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-description {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ---------- 4. NAVIGATION ---------- */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--ivory);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(73, 55, 45, 0.08);
+}
+
+.logo {
+    font-family: var(--heading-font);
+    font-size: 2rem;
+    color: var(--espresso);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 0.82rem;
+    letter-spacing: 1px;
+    color: var(--espresso);
+    transition: var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--espresso);
+    font-size: 1.8rem;
+}
+
+/* ---------- 5. BUTTONS ---------- */
+
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    border: 1px solid var(--espresso);
+    color: var(--espresso);
+    font-size: 0.78rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background: var(--espresso);
+    color: var(--ivory);
+}
+
+.btn-filled {
+    background: var(--espresso);
+    color: var(--ivory);
+}
+
+.btn-filled:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+}
+
+/* ---------- 6. HERO SECTION ---------- */
+
+.hero {
+    min-height: 85vh;
+    padding: 70px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-title {
+    margin-bottom: 25px;
+}
+
+.hero-title span {
+    color: var(--taupe);
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 480px;
+    font-size: 1rem;
+    margin-bottom: 35px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 600px;
+    background: var(--sand);
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ---------- 7. GENERAL SECTIONS ---------- */
+
+.section {
+    padding: var(--section-padding);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* ---------- 8. ARTWORK GRID ---------- */
+
+.artwork-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.artwork-card {
+    background: transparent;
+    overflow: hidden;
+}
+
+.artwork-image {
+    height: 420px;
+    background: var(--sand);
+    overflow: hidden;
+    position: relative;
+}
+
+.artwork-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.artwork-card:hover .artwork-image img {
+    transform: scale(1.05);
+}
+
+.artwork-info {
+    padding: 22px 5px;
+}
+
+.artwork-info h3 {
+    margin-bottom: 8px;
+}
+
+.artwork-info p {
+    font-size: 0.85rem;
+}
+
+.artwork-category {
+    color: var(--taupe);
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+/* ---------- 9. STORY SECTION ---------- */
+
+.story-section {
+    background: var(--sand);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.story-image {
+    height: 550px;
+    background: var(--ivory);
+    overflow: hidden;
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.story-content {
+    max-width: 550px;
+}
+
+.story-content p {
+    margin: 20px 0;
+}
+
+/* ---------- 10. FOOTER ---------- */
+
+.footer {
+    background: var(--espresso);
+    color: var(--ivory);
+    padding: 70px 8% 30px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 50px;
+}
+
+.footer h3,
+.footer .logo {
+    color: var(--ivory);
+    margin-bottom: 20px;
+}
+
+.footer p,
+.footer a {
+    color: rgba(247, 243, 235, 0.7);
+    font-size: 0.9rem;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(247, 243, 235, 0.2);
+    padding-top: 25px;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+/* ---------- 11. PAGE BANNER ---------- */
+
+.page-banner {
+    padding: 100px 8%;
+    text-align: center;
+    background: var(--sand);
+}
+
+.page-banner h1 {
+    margin-bottom: 15px;
+}
+
+/* ---------- 12. RESPONSIVE DESIGN ---------- */
+
+@media (max-width: 1000px) {
+    .nav-links {
+        gap: 18px;
+    }
+
+    .artwork-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --section-padding: 75px 6%;
+    }
+
+    .navbar {
+        min-height: 72px;
+        padding: 15px 6%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        padding: 25px 6%;
+        background: var(--ivory);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+        border-bottom: 1px solid var(--sand);
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 55px 6%;
+        min-height: auto;
+    }
+
+    .hero-image {
+        height: 430px;
+    }
+
+    .story-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .story-image {
+        height: 420px;
+    }
+
+    .artwork-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .artwork-image {
+        height: 450px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.65rem;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    .artwork-image {
+        height: 380px;
+    }
+
+    .btn {
+        padding: 12px 22px;
+    }
+}
+
+/* ========================================
+   COLLECTION PAGE
+======================================== */
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 55px;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid var(--sand);
+    color: var(--espresso);
+    padding: 11px 23px;
+    font-size: 0.78rem;
+    letter-spacing: 1px;
+    transition: var(--transition);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--espresso);
+    border-color: var(--espresso);
+    color: var(--ivory);
+}
+
+#artworkGrid {
+    align-items: start;
+}
+
+@media (max-width: 480px) {
+    .filter-buttons {
+        gap: 10px;
+    }
+
+    .filter-btn {
+        padding: 9px 15px;
+        font-size: 0.72rem;
+    }
+}
+
+/* ========================================
+   ABOUT PAGE
+======================================== */
+
+.about-values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    margin-top: 55px;
+}
+
+.value-card {
+    padding: 35px 28px;
+    border: 1px solid var(--sand);
+    transition: var(--transition);
+}
+
+.value-card:hover {
+    background: var(--sand);
+    transform: translateY(-5px);
+}
+
+.value-number {
+    display: block;
+    color: var(--gold);
+    font-family: var(--heading-font);
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.value-card h3 {
+    margin-bottom: 15px;
+}
+
+.value-card p {
+    font-size: 0.92rem;
+}
+
+.artist-note {
+    background: var(--sand);
+    text-align: center;
+}
+
+.artist-note h2 {
+    max-width: 850px;
+    margin: 0 auto 25px;
+    font-style: italic;
+}
+
+.artist-note > p:last-child {
+    color: var(--taupe);
+    letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+    .about-values {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* ========================================
+   ARTWORK STORIES PAGE
+======================================== */
+
+.art-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+    margin-bottom: 120px;
+}
+
+.art-story:last-child {
+    margin-bottom: 0;
+}
+
+.art-story.reverse .art-story-image {
+    order: 2;
+}
+
+.art-story.reverse .art-story-content {
+    order: 1;
+}
+
+.art-story-image {
+    height: 580px;
+    background: var(--sand);
+    overflow: hidden;
+}
+
+.art-story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.art-story-image:hover img {
+    transform: scale(1.04);
+}
+
+.art-story-content {
+    max-width: 540px;
+}
+
+.art-story-content h2 {
+    margin-bottom: 15px;
+}
+
+.story-meta {
+    color: var(--taupe);
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.art-story-content > p:not(.section-label):not(.story-meta) {
+    margin-bottom: 18px;
+}
+
+.story-highlight {
+    border-left: 2px solid var(--gold);
+    padding-left: 18px;
+    color: var(--espresso);
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .art-story {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 75px;
+    }
+
+    .art-story.reverse .art-story-image,
+    .art-story.reverse .art-story-content {
+        order: initial;
+    }
+
+    .art-story-image {
+        height: 420px;
+    }
+}
+
+/* ========================================
+   STUDIO PAGE
+======================================== */
+
+.studio-intro {
+    background: var(--sand);
+    text-align: center;
+}
+
+.studio-intro-content {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.studio-intro-content h2 {
+    margin-bottom: 25px;
+}
+
+.studio-intro-content p:not(.section-label) {
+    margin-bottom: 15px;
+}
+
+.studio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 300px;
+    gap: 20px;
+}
+
+.studio-item {
+    position: relative;
+    overflow: hidden;
+    background: var(--sand);
+}
+
+.studio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.studio-item:hover img {
+    transform: scale(1.06);
+}
+
+.studio-tall {
+    grid-row: span 2;
+}
+
+.studio-wide {
+    grid-column: span 2;
+}
+
+.studio-overlay {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 45px 22px 22px;
+    background: linear-gradient(transparent, rgba(30, 23, 18, 0.8));
+    color: var(--white);
+}
+
+.studio-overlay h3 {
+    color: var(--white);
+    margin-bottom: 5px;
+}
+
+.studio-overlay p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+    .studio-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 230px;
+        gap: 12px;
+    }
+
+    .studio-tall {
+        grid-row: span 1;
+    }
+
+    .studio-wide {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 480px) {
+    .studio-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 300px;
+    }
+
+    .studio-tall,
+    .studio-wide {
+        grid-row: auto;
+        grid-column: auto;
+    }
+}
+
+/* ========================================
+   SHOP PAGE
+======================================== */
+
+.shop-intro {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.shop-intro h2 {
+    margin-bottom: 20px;
+}
+
+.shop-intro > p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.shop-card {
+    padding-bottom: 20px;
+}
+
+.availability {
+    color: var(--taupe);
+    font-size: 0.8rem;
+    margin: 12px 0 18px;
+    letter-spacing: 0.5px;
+}
+
+.shop-btn {
+    margin-top: 5px;
+    font-size: 0.7rem;
+    padding: 12px 18px;
+}
+
+@media (max-width: 480px) {
+    .shop-btn {
+        width: 100%;
+        text-align: center;
+    }
+}

@@ -1,102 +1,252 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | thesymphonyofpaint</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon"
-        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎨</text></svg>">
+
+    <title>About the Artist | Symphony of Paint</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <!-- NAVBAR -->
-    <header>
-        <div class="logo">thesymphonyofpaint</div>
+    <!-- NAVIGATION -->
+    <header class="navbar">
 
-        <div class="menu-toggle" id="menu-toggle">☰</div>
+        <a href="index.html" class="logo">Symphony<span>.</span></a>
 
-        <nav id="nav">
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="index.html#collection">My Collection</a>
-            <a href="index.html#shop">Shop</a>
-            <a href="#contact">Contact</a>
-        </nav>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="stories.html">Stories</a></li>
+            <li><a href="studio.html">Studio</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
     </header>
 
-    <!-- ABOUT SECTION -->
-    <section class="about-page">
-        <div class="about-container">
 
-            <div class="about-text">
-                <h1>About Me</h1>
-                <p>
-                    Hi, I’m Helly — an IT student by degree, but an artist at heart.
-                </p>
-                <p>
-                    I primarily work with acrylics and sketches, exploring different mediums and techniques along the
-                    way. My art is deeply inspired by divine figures, whose presence and symbolism influence much of
-                    what I create.</p>
-                <p>
-                    For me, art is not about perfection — it’s about feeling, growth, and honesty. I believe in creating
-                    slowly, embracing imperfections, and letting each piece evolve naturally.
-                </p>
-                <p>
-                    Every artwork I make is a reflection of emotion, spirituality, and a quiet connection between the
-                    art and the viewer.
-                </p>
+    <main>
+
+        <!-- PAGE BANNER -->
+        <section class="page-banner">
+
+            <p class="section-label">THE PERSON BEHIND THE PAINTINGS</p>
+
+            <h1>My Story</h1>
+
+            <p>A little introduction to the artist behind Symphony of Paint.</p>
+
+        </section>
+
+
+        <!-- ABOUT INTRO -->
+        <section class="section story-section">
+
+            <div class="story-image">
+
+                <img
+                    src="assets/artist/helly.jpg"
+                    alt="Helly, artist behind Symphony of Paint"
+                >
+
             </div>
 
-            <div class="about-image">
-                <img src="me.jpg" alt="Artist Image">
+
+            <div class="story-content">
+
+                <p class="section-label">HELLO, I'M HELLY</p>
+
+                <h2>An IT student by degree, an artist at heart.</h2>
+
+                <p>
+                    Hi! I'm Helly, the person behind Symphony of Paint.
+                    I'm someone who finds happiness in colours, creativity
+                    and the little details that make life beautiful.
+                </p>
+
+                <p>
+                    While technology is a part of my academic journey,
+                    art has always been a special part of who I am.
+                    It's my space to slow down, experiment and express
+                    feelings that words sometimes cannot.
+                </p>
+
+                <p>
+                    From acrylic paintings to pencil sketches and
+                    exploring different art forms, I love discovering
+                    something new with every creation.
+                </p>
+
             </div>
 
-        </div>
-    </section>
+        </section>
+
+
+        <!-- MY APPROACH -->
+        <section class="section">
+
+            <div class="section-header">
+
+                <p class="section-label">WHAT ART MEANS TO ME</p>
+
+                <h2 class="section-heading">A little more than colours.</h2>
+
+                <p class="section-description">
+                    My art journey is not about creating perfect things.
+                    It is about enjoying the process and allowing every
+                    creation to be its own kind of beautiful.
+                </p>
+
+            </div>
+
+
+            <div class="about-values">
+
+                <article class="value-card">
+
+                    <span class="value-number">01</span>
+
+                    <h3>Experimentation</h3>
+
+                    <p>
+                        Exploring different mediums, textures and techniques
+                        keeps my creative world exciting.
+                    </p>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <span class="value-number">02</span>
+
+                    <h3>Devotion</h3>
+
+                    <p>
+                        Divine figures and spiritual themes have a special
+                        place in many of my creations.
+                    </p>
+
+                </article>
+
+
+                <article class="value-card">
+
+                    <span class="value-number">03</span>
+
+                    <h3>Imperfection</h3>
+
+                    <p>
+                        I believe every little mistake is part of learning.
+                        Art doesn't need to be perfect to be meaningful.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL NOTE -->
+        <section class="section artist-note">
+
+            <p class="section-label">A NOTE FROM ME</p>
+
+            <h2>
+                "I want to create, explore, learn
+                and enjoy every little step along the way."
+            </h2>
+
+            <p>With love, Helly ♡</p>
+
+        </section>
+
+
+        <!-- CTA -->
+        <section class="section">
+
+            <div class="section-header">
+
+                <p class="section-label">LET'S EXPLORE TOGETHER</p>
+
+                <h2 class="section-heading">Thank you for being a part of my journey.</h2>
+
+                <a href="collection.html" class="btn btn-filled">
+                    Explore my artworks
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
 
     <!-- FOOTER -->
-    <footer id="contact">
-        <div class="footer-container">
+    <footer class="footer">
 
-            <div class="footer-left">
-                <h3>thesymphonyofpaint</h3>
-                <p>Expressing emotions through art & creativity 🎨</p>
+        <div class="footer-content">
+
+            <div>
+                <a href="index.html" class="logo">Symphony<span>.</span></a>
+                <p>Where colours become stories.</p>
             </div>
 
-            <div class="footer-center">
-                <h4>Contact</h4>
-                <a
-                    href="mailto:viramgamihelly0059@gmail.com?subject=Artwork Inquiry&body=Hi Helly, I loved your artwork...">Email:
-                    viramgamihelly0059@gmail.com
-                </a>
-                <!-- <p>Phone: +91 98765 43210</p> -->
+            <div>
+                <h3>Explore</h3>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="collection.html">Collection</a>
+                    <a href="stories.html">Stories</a>
+                    <a href="shop.html">Shop</a>
+                </div>
             </div>
 
-            <div class="footer-right">
-                <h4>Follow Me</h4>
-                <a href="https://instagram.com/thesymphonyofpaint._" target="_blank">Instagram:
-                    @thesymphonyofpaint._
-                </a>
-                <!-- <p>Portfolio: yoursite.com</p> -->
+            <div>
+                <h3>Connect</h3>
+                <div class="footer-links">
+                    <a href="mailto:viramgamihelly0059@gmail.com">Email</a>
+                    <a href="https://instagram.com/thesymphonyofpaint._" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="contact.html">Contact</a>
+                </div>
             </div>
 
         </div>
 
-        <p class="footer-bottom">© 2026 thesymphonyofpaint | All Rights Reserved</p>
+        <div class="footer-bottom">
+            © 2026 Symphony of Paint. Created with love.
+        </div>
+
     </footer>
 
-    <!-- JS -->
-    <script>
-        const toggle = document.getElementById("menu-toggle");
-        const nav = document.getElementById("nav");
 
-        toggle.onclick = () => {
-            nav.classList.toggle("active");
-            toggle.innerHTML = nav.classList.contains("active") ? "✖" : "☰";
-        };
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", () => {
+            navLinks.classList.toggle("show");
+        });
+
+        navLinks.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => {
+                navLinks.classList.remove("show");
+            });
+        });
     </script>
 
 </body>
+</html>
