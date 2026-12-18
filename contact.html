@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Symphony of Paint</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Symphony <span> of Paint</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="stories.html">Stories</a>
+            <a href="studio.html">Studio</a>
+            <a href="about.html">About</a>
+            <a href="shop.html">Shop</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h1>I'd Love to Hear From You</h1>
+            <p>For enquiries, collaborations, or simply a little conversation about art.</p>
+        </section>
+
+        <section class="section contact-section">
+
+            <div class="contact-info">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>Every conversation begins somewhere.</h2>
+
+                <p>
+                    Have a question about an artwork? Interested in a custom
+                    painting? Or just want to share your thoughts?
+                    My inbox is always open.
+                </p>
+
+                <div class="contact-detail">
+                    <span>Email</span>
+                    <a href="mailto:viramgamihelly0059@gmail.com">
+                        viramgamihelly0059@gmail.com
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <span>Instagram</span>
+                    <a href="https://instagram.com/thesymphonyofpaint._" target="_blank" rel="noopener noreferrer">
+                        @thesymphonyofpaint._
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <span>For</span>
+                    <p>Artwork enquiries · Custom commissions · Collaborations</p>
+                </div>
+            </div>
+
+
+
+            <div class="contact-form-wrapper">
+
+                <p class="eyebrow">SEND A MESSAGE</p>
+                <h2>Let's Talk Art</h2>
+
+                <form class="contact-form" id="contactForm"
+                    action="https://docs.google.com/forms/d/e/1FAIpQLScdke5MYQTYHG2gxWL94z_j868SPk9JoGrZagpfPwHqejt04Q/formResponse"
+                    method="POST" target="googleFormFrame">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="entry.948947869" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="entry.671136354" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">What would you like to discuss?</label>
+                        <select id="subject" name="entry.1715087" required>
+                            <option value="">Choose an option</option>
+                            <option value="Artwork enquiry">Artwork enquiry</option>
+                            <option value="Custom commission">Custom commission</option>
+                            <option value="Collaboration">Collaboration</option>
+                            <option value="General message">General message</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="entry.1152360527" rows="6"
+                            placeholder="Tell me what's on your mind..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="size">Preferred Artwork Size (Optional)</label>
+                        <input type="text" id="size" name="entry.1153912696" placeholder="e.g. 16 × 20 inches">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Budget Range</label>
+                        <select id="budget" name="entry.2124332232">
+                            <option value="">Choose your budget</option>
+                            <option value="Below ₹2,000">Below ₹2,000</option>
+                            <option value="₹2,000–₹5,000">₹2,000–₹5,000</option>
+                            <option value="₹5,000–₹10,000">₹5,000–₹10,000</option>
+                            <option value="Above ₹10,000">Above ₹10,000</option>
+                            <option value="Not sure yet">Not sure yet</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" id="submitBtn">
+                        Send Message
+                    </button>
+
+                    <p class="form-note" id="formMessage" role="status"></p>
+
+                </form>
+
+                <iframe name="googleFormFrame" id="googleFormFrame" style="display:none;" title="Form submission frame">
+                </iframe>
+
+            </div>
+
+
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">Symphony <span>of Paint</span></a>
+        <p>Where colours become stories.</p>
+
+        <div class="footer-links">
+            <a href="collection.html">Collection</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Symphony of Paint. Created with love.
+        </p>
+    </footer>
+
+
+    <script>
+        const contactForm = document.getElementById("contactForm");
+        const formMessage = document.getElementById("formMessage");
+        const submitBtn = document.getElementById("submitBtn");
+
+        contactForm.addEventListener("submit", function () {
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Sending...";
+
+            formMessage.textContent = "Sending your message...";
+
+            setTimeout(function () {
+                formMessage.textContent =
+                    "Thank you for reaching out! Your message has been submitted. I'll be in touch soon.";
+
+                submitBtn.disabled = false;
+                submitBtn.textContent = "Send Message";
+
+                contactForm.reset();
+            }, 2500);
+        });
+    </script>
+
+
+</body>
+
+</html>

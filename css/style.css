@@ -803,3 +803,364 @@ p {
         text-align: center;
     }
 }
+
+/* ========================================
+   COMMISSIONS PAGE
+======================================== */
+
+.commission-intro {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.commission-intro h2 {
+    margin-bottom: 24px;
+}
+
+.commission-intro p:not(.eyebrow) {
+    max-width: 720px;
+    margin: 0 auto 18px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.process-card {
+    background: var(--sand);
+    padding: 32px 25px;
+    border-radius: 4px;
+}
+
+.process-number {
+    display: block;
+    color: var(--taupe);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    margin-bottom: 22px;
+}
+
+.process-card h3 {
+    margin-bottom: 14px;
+}
+
+.process-card p {
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.commission-note {
+    background: var(--sand);
+    text-align: center;
+}
+
+.commission-note-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.commission-note h2 {
+    margin-bottom: 20px;
+}
+
+.commission-note p:not(.eyebrow) {
+    margin-bottom: 28px;
+}
+
+@media (max-width: 900px) {
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   CONTACT PAGE
+======================================== */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.contact-info h2,
+.contact-form-wrapper h2 {
+    margin-bottom: 22px;
+}
+
+.contact-info > p:not(.eyebrow) {
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.contact-detail {
+    margin-bottom: 28px;
+}
+
+.contact-detail span {
+    display: block;
+    color: var(--taupe);
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+}
+
+.contact-detail a,
+.contact-detail p {
+    color: var(--espresso);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-detail a:hover {
+    color: var(--taupe);
+}
+
+.contact-form-wrapper {
+    background: var(--sand);
+    padding: 45px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    color: var(--espresso);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid rgba(73, 55, 45, 0.2);
+    background: var(--ivory);
+    color: var(--espresso);
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--taupe);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.contact-form .btn {
+    align-self: flex-start;
+    cursor: pointer;
+    border: none;
+}
+
+.form-note {
+    font-size: 0.8rem;
+    color: var(--taupe);
+    line-height: 1.6;
+}
+
+@media (max-width: 800px) {
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .contact-form-wrapper {
+        padding: 30px 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-form .btn {
+        width: 100%;
+    }
+}
+
+/* ========================================
+   GOOGLE FORMS EMBED
+======================================== */
+
+.google-form-wrapper {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.google-form-wrapper iframe {
+    display: block;
+    width: 100%;
+    min-height: 1700px;
+    border: none;
+    background: transparent;
+}
+
+@media (max-width: 480px) {
+    .google-form-wrapper {
+        padding: 25px 12px;
+    }
+
+    .google-form-wrapper iframe {
+        min-height: 1850px;
+    }
+}
+
+/* ARTWORK LIGHTBOX */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(20, 16, 13, 0.94);
+    align-items: center;
+    justify-content: center;
+    padding: 40px 7%;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    max-width: 1100px;
+    width: 100%;
+    max-height: 85vh;
+}
+
+.lightbox-content img {
+    max-width: 60%;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+.lightbox-info {
+    color: var(--ivory);
+    max-width: 350px;
+}
+
+.lightbox-info h2 {
+    font-family: var(--heading-font);
+    font-size: 2.5rem;
+    margin: 15px 0;
+}
+
+.lightbox-info p {
+    line-height: 1.8;
+}
+
+#lightboxCategory {
+    color: var(--gold);
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.lightbox-close,
+.lightbox-nav {
+    position: absolute;
+    background: none;
+    border: none;
+    color: var(--ivory);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lightbox-close {
+    top: 25px;
+    right: 35px;
+    font-size: 2.5rem;
+}
+
+.lightbox-nav {
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    padding: 15px;
+}
+
+.lightbox-prev {
+    left: 20px;
+}
+
+.lightbox-next {
+    right: 20px;
+}
+
+.lightbox-close:hover,
+.lightbox-nav:hover {
+    color: var(--gold);
+}
+
+/* MOBILE LIGHTBOX */
+
+@media (max-width: 768px) {
+    .lightbox {
+        padding: 65px 20px 30px;
+    }
+
+    .lightbox-content {
+        flex-direction: column;
+        gap: 20px;
+        max-height: 85vh;
+        overflow-y: auto;
+    }
+
+    .lightbox-content img {
+        max-width: 100%;
+        max-height: 55vh;
+    }
+
+    .lightbox-info {
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .lightbox-info h2 {
+        font-size: 1.8rem;
+    }
+
+    .lightbox-nav {
+        font-size: 1.4rem;
+    }
+
+    .lightbox-prev {
+        left: 2px;
+    }
+
+    .lightbox-next {
+        right: 2px;
+    }
+}

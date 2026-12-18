@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,7 +10,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -20,7 +22,7 @@
     <!-- NAVIGATION -->
     <header class="navbar">
 
-        <a href="index.html" class="logo">Symphony<span>.</span></a>
+        <a href="index.html" class="logo">Symphony<span>of Paint</span></a>
 
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
 
@@ -92,7 +94,7 @@
                 <article class="artwork-card" data-category="acrylic">
 
                     <div class="artwork-image">
-                        <img src="assets/artworks/where-love-becomes-divine.jpg" alt="Where Love Becomes Divine">
+                        <img src="assets/where-love-becomes-divine.jpg" alt="Where Love Becomes Divine">
                     </div>
 
                     <div class="artwork-info">
@@ -107,7 +109,7 @@
                 <article class="artwork-card" data-category="acrylic">
 
                     <div class="artwork-image">
-                        <img src="assets/artworks/anantaya.jpg" alt="Anantaya The Infinite">
+                        <img src="assets/anantaya.jpg" alt="Anantaya The Infinite">
                     </div>
 
                     <div class="artwork-info">
@@ -122,7 +124,7 @@
                 <article class="artwork-card" data-category="traditional">
 
                     <div class="artwork-image">
-                        <img src="assets/artworks/shreenathi-ji.jpg" alt="Shreenathi Ji">
+                        <img src="assets/shreenathi-ji.jpg" alt="Shreenathi Ji">
                     </div>
 
                     <div class="artwork-info">
@@ -137,13 +139,14 @@
                 <article class="artwork-card" data-category="acrylic">
 
                     <div class="artwork-image">
-                        <img src="assets/artworks/silent-dominion.jpg" alt="Silent Dominion">
+                        <img src="assets/silent-dominion.jpg" alt="Silent Dominion">
                     </div>
 
                     <div class="artwork-info">
                         <p class="artwork-category">Acrylic on Canvas · 24 × 28 inches</p>
                         <h3>Silent Dominion</h3>
-                        <p>A black panther with a golden gaze against a crimson background, expressing quiet strength.</p>
+                        <p>A black panther with a golden gaze against a crimson background, expressing quiet strength.
+                        </p>
                     </div>
 
                 </article>
@@ -152,7 +155,7 @@
                 <article class="artwork-card" data-category="sketch">
 
                     <div class="artwork-image">
-                        <img src="assets/artworks/shree-krishna-sketch.jpg" alt="Shree Krishna pencil sketch">
+                        <img src="assets/shree-krishna-sketch.jpeg" alt="Shree Krishna pencil sketch">
                     </div>
 
                     <div class="artwork-info">
@@ -240,7 +243,8 @@
                 <h3>Connect</h3>
                 <div class="footer-links">
                     <a href="mailto:viramgamihelly0059@gmail.com">Email</a>
-                    <a href="https://instagram.com/thesymphonyofpaint._" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://instagram.com/thesymphonyofpaint._" target="_blank"
+                        rel="noopener noreferrer">Instagram</a>
                     <a href="contact.html">Contact</a>
                 </div>
             </div>
@@ -253,6 +257,28 @@
 
     </footer>
 
+    <!-- ARTWORK LIGHTBOX -->
+    <div class="lightbox" id="artworkLightbox">
+
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev">&#10094;</button>
+
+        <div class="lightbox-content">
+
+            <img src="" alt="" id="lightboxImage">
+
+            <div class="lightbox-info">
+                <p id="lightboxCategory"></p>
+                <h2 id="lightboxTitle"></h2>
+                <p id="lightboxDescription"></p>
+            </div>
+
+        </div>
+
+        <button class="lightbox-nav lightbox-next" id="lightboxNext">&#10095;</button>
+
+    </div>
 
     <!-- SCRIPTS -->
     <script>
@@ -299,7 +325,102 @@
 
         });
 
+        // ARTWORK LIGHTBOX FUNCTIONALITY
+
+        const lightbox = document.getElementById("artworkLightbox");
+        const lightboxImage = document.getElementById("lightboxImage");
+        const lightboxTitle = document.getElementById("lightboxTitle");
+        const lightboxCategory = document.getElementById("lightboxCategory");
+        const lightboxDescription = document.getElementById("lightboxDescription");
+
+        const closeLightbox = document.getElementById("lightboxClose");
+        const prevArtwork = document.getElementById("lightboxPrev");
+        const nextArtwork = document.getElementById("lightboxNext");
+
+        let currentArtworkIndex = 0;
+        let visibleArtworks = [];
+
+        function updateLightbox() {
+            const card = visibleArtworks[currentArtworkIndex];
+
+            const image = card.querySelector("img");
+            const title = card.querySelector("h3");
+            const category = card.querySelector(".artwork-category");
+            const description = card.querySelector(".artwork-info p:last-child");
+
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt;
+            lightboxTitle.textContent = title.textContent;
+            lightboxCategory.textContent = category.textContent;
+            lightboxDescription.textContent = description.textContent;
+        }
+
+        function openLightbox(card) {
+            visibleArtworks = Array.from(artworkCards).filter(
+                artwork => artwork.style.display !== "none"
+            );
+
+            currentArtworkIndex = visibleArtworks.indexOf(card);
+
+            updateLightbox();
+            lightbox.classList.add("active");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeArtworkLightbox() {
+            lightbox.classList.remove("active");
+            document.body.style.overflow = "";
+        }
+
+        artworkCards.forEach(card => {
+            card.style.cursor = "pointer";
+
+            card.addEventListener("click", () => {
+                openLightbox(card);
+            });
+        });
+
+        nextArtwork.addEventListener("click", () => {
+            currentArtworkIndex =
+                (currentArtworkIndex + 1) % visibleArtworks.length;
+
+            updateLightbox();
+        });
+
+        prevArtwork.addEventListener("click", () => {
+            currentArtworkIndex =
+                (currentArtworkIndex - 1 + visibleArtworks.length) %
+                visibleArtworks.length;
+
+            updateLightbox();
+        });
+
+        closeLightbox.addEventListener("click", closeArtworkLightbox);
+
+        lightbox.addEventListener("click", event => {
+            if (event.target === lightbox) {
+                closeArtworkLightbox();
+            }
+        });
+
+        document.addEventListener("keydown", event => {
+            if (!lightbox.classList.contains("active")) return;
+
+            if (event.key === "Escape") {
+                closeArtworkLightbox();
+            }
+
+            if (event.key === "ArrowRight") {
+                nextArtwork.click();
+            }
+
+            if (event.key === "ArrowLeft") {
+                prevArtwork.click();
+            }
+        });
+
     </script>
 
 </body>
+
 </html>
