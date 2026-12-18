@@ -54,6 +54,9 @@ Preview
 ![Home page](preview/home.png)
 ![Collection section](preview/collection.png)
 ![Shop section](preview/shop.png)
+![Stories section](preview/stories.png)
+![Studio section](preview/studio.png)
+![Contact section](preview/contact.png)
 
  About Me
 
