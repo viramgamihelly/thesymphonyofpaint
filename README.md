@@ -25,12 +25,27 @@ Built With
 
 Project Structure
 
-TheSymphonyOfPaint/
+
+symphony-of-paint/
 │
 ├── index.html
-├── style.css
+├── collection.html
+├── stories.html
+├── studio.html
 ├── about.html
+├── shop.html
+├── commissions.html
+├── contact.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│
+├── assets/
+│
 └── README.md
+
 
 
 Purpose
