@@ -1164,3 +1164,31 @@ p {
         right: 2px;
     }
 }
+/* BRAND LOGO */
+
+.navbar {
+    min-height: 75px;
+    padding: 12px 5%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 145px;
+    height: 45px;
+    object-fit: contain;
+    object-position: left center;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .logo img {
+        width: 115px;
+        height: 38px;
+    }
+}
