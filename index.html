@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Symphony of Paint | Where Colours Become Stories</title>
-     <link rel="icon" type="image/png" href="./assets/icons/favicon.png?v=4">
+    <link rel="icon" type="image/png" href="./assets/icons/favicon.png?v=4">
 
     <meta name="description" content="Explore the art, stories and creative journey of Symphony of Paint by Helly.">
 
@@ -312,24 +312,45 @@
             © 2026 Symphony of Paint. Created with love.
         </div>
 
-    </footer>
+        <div class="developer-credit">
+            Designed & developed with ♡ by
+
+            <a href="https://github.com/viramgamihelly" target="_blank" rel="noopener noreferrer">
+                Helly
+            </a>
+
+            <p>IT Student · Developer · Artist</p>
+
+            <div class="developer-socials">
+                <a href="https://github.com/viramgamihelly" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <span>·</span>
+
+                <a href="www.linkedin.com/in/helly-viramgami-463815376" target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </div>
+        </div>
 
 
-    <!-- NAVIGATION SCRIPT -->
-    <script>
-        const menuToggle = document.getElementById("menuToggle");
-        const navLinks = document.getElementById("navLinks");
 
-        menuToggle.addEventListener("click", () => {
-            navLinks.classList.toggle("show");
-        });
+        <!-- NAVIGATION SCRIPT -->
+        <script>
+            const menuToggle = document.getElementById("menuToggle");
+            const navLinks = document.getElementById("navLinks");
 
-        navLinks.querySelectorAll("a").forEach(link => {
-            link.addEventListener("click", () => {
-                navLinks.classList.remove("show");
+            menuToggle.addEventListener("click", () => {
+                navLinks.classList.toggle("show");
             });
-        });
-    </script>
+
+            navLinks.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", () => {
+                    navLinks.classList.remove("show");
+                });
+            });
+        </script>
 
 </body>
 
