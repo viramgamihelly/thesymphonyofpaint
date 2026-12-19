@@ -63,7 +63,7 @@ This project also serves as a demonstration of my front-end web development skil
 
 Live Website
 
-https://viramgamihelly.github.io/thesymphonyofpaint/
+[https://symphony-of-paint.vercel.app/]
 
 Preview
 ![Home page](preview/home.png)
